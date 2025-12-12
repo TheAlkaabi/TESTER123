@@ -1,0 +1,108 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0-rtm.5.json",
+  "runs": [
+    {
+      "results": [
+        {
+          "ruleId": "C26819",
+          "message": {
+            "text": "Unannotated fallthrough between switch labels (es.78)."
+          },
+          "analysisTarget": {
+            "uri": "file:///c:/users/user/source/repos/tester123/tester123/external/imgui/imgui_draw.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/external/imgui/imstb_truetype.h"
+                },
+                "region": {
+                  "startLine": 2148,
+                  "startColumn": 12
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "stbtt__run_charstring",
+                  "decoratedName": "?stbtt__run_charstring@@YAHPBUstbtt_fontinfo@@HPAUstbtt__csctx@@@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tool": {
+        "driver": {
+          "name": "PREfast",
+          "fullName": "MSVC Code Analysis",
+          "version": "14.44.35222.0",
+          "informationUri": "https://aka.ms/cpp/ca"
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "file:///c:/users/user/source/repos/tester123/tester123/external/imgui/imgui_draw.cpp"
+          },
+          "roles": [
+            "analysisTarget"
+          ],
+          "hashes": {
+            "sha-256": "90c92ad4520741d576258973f7a5b1269b642ae79d6dcef478e0110d63bca84e"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/external/imgui/imstb_truetype.h"
+          },
+          "roles": [
+            "resultFile"
+          ],
+          "hashes": {
+            "sha-256": "88f0a25e27f5eefd6ec50c42fc5fe3026aa8170603efa08aa18d622db8660923"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/user/source/repos/tester123/tester123/external/imgui/imgui.h"
+          },
+          "hashes": {
+            "sha-256": "844970ac91dfcf447a42cbc0c5ef4516d93cd4d46f2b3eae02ca482415a5ec70"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/user/source/repos/tester123/tester123/external/imgui/imconfig.h"
+          },
+          "hashes": {
+            "sha-256": "6e5687893594ebfaf8569280cfea83d025904a8a4e23bec073086f6c5bc8f7fb"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/user/source/repos/tester123/tester123/external/imgui/imgui_internal.h"
+          },
+          "hashes": {
+            "sha-256": "ddb54c8fe0bf5bc0e291c7109a6fa1efb387e67663a0a0ed9725a897f69ad566"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/user/source/repos/tester123/tester123/external/imgui/imstb_rectpack.h"
+          },
+          "hashes": {
+            "sha-256": "2efa3d5f7d003c19743b15155dad9f46d9f9fc783a18893d703b431d3c990972"
+          }
+        }
+      ]
+    }
+  ]
+}

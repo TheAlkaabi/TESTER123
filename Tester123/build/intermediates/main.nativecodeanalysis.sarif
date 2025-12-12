@@ -1,0 +1,1002 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0-rtm.5.json",
+  "runs": [
+    {
+      "results": [
+        {
+          "ruleId": "C28251",
+          "message": {
+            "text": "Inconsistent annotation for 'WinMain': this instance has no annotations. See c:\\program files (x86)\\windows kits\\10\\include\\10.0.26100.0\\um\\winbase.h(1062). "
+          },
+          "analysisTarget": {
+            "uri": "file:///c:/users/user/source/repos/tester123/tester123/src/main.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                },
+                "region": {
+                  "startLine": 25,
+                  "startColumn": 14
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "WinMain",
+                  "decoratedName": "WinMain@16",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C6387",
+          "message": {
+            "text": "'render_target_view' could be '0':  this does not adhere to the specification for the function 'ID3D11DeviceContext::ClearRenderTargetView'. "
+          },
+          "analysisTarget": {
+            "uri": "file:///c:/users/user/source/repos/tester123/tester123/src/main.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                },
+                "region": {
+                  "startLine": 159,
+                  "startColumn": 3,
+                  "endLine": 159,
+                  "endColumn": 61
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "WinMain",
+                  "decoratedName": "WinMain@16",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 27,
+                            "startColumn": 14
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 28,
+                            "startColumn": 12
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 29,
+                            "startColumn": 11
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 30,
+                            "startColumn": 17
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 31,
+                            "startColumn": 15
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 32,
+                            "startColumn": 19
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 34,
+                            "startColumn": 18
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 36,
+                            "startColumn": 13
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 51,
+                            "startColumn": 28
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 54,
+                            "startColumn": 8
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 55,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 57,
+                            "startColumn": 8
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 58,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 60,
+                            "startColumn": 9
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 61,
+                            "startColumn": 17
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 63,
+                            "startColumn": 17
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 70,
+                            "startColumn": 31
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 73,
+                            "startColumn": 23
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 74,
+                            "startColumn": 38
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 75,
+                            "startColumn": 40
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 76,
+                            "startColumn": 23
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 77,
+                            "startColumn": 22
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 78,
+                            "startColumn": 17
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 79,
+                            "startColumn": 17
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 80,
+                            "startColumn": 14
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 81,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 82,
+                            "startColumn": 11
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 84,
+                            "startColumn": 30
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 89,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 90,
+                            "startColumn": 23
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 91,
+                            "startColumn": 18
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 92,
+                            "startColumn": 26
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 93,
+                            "startColumn": 20
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 95,
+                            "startColumn": 31
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 110,
+                            "startColumn": 19
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 111,
+                            "startColumn": 23
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 113,
+                            "startColumn": 6
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 114,
+                            "startColumn": 33
+                          }
+                        },
+                        "message": {
+                          "text": "'render_target_view' may be NULL"
+                        }
+                      },
+                      "kinds": [
+                        "declaration"
+                      ],
+                      "importance": "essential"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 115,
+                            "startColumn": 23
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 121,
+                            "startColumn": 12
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 122,
+                            "startColumn": 14
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 124,
+                            "startColumn": 22
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 125,
+                            "startColumn": 24
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 127,
+                            "startColumn": 22
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 128,
+                            "startColumn": 21
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 130,
+                            "startColumn": 7
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 131,
+                            "startColumn": 9
+                          }
+                        },
+                        "message": {
+                          "text": "Enter this loop, (assume 'running')"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 132,
+                            "startColumn": 7
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 133,
+                            "startColumn": 21
+                          }
+                        },
+                        "message": {
+                          "text": "Skip this loop, (assume 'PeekMessageW(&msg, 0, 0, 0, 1)' is false)"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 142,
+                            "startColumn": 7
+                          }
+                        },
+                        "message": {
+                          "text": "Skip this branch, (assume '!running' is false)"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 146,
+                            "startColumn": 26
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 147,
+                            "startColumn": 27
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 149,
+                            "startColumn": 18
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 151,
+                            "startColumn": 50
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 155,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 157,
+                            "startColumn": 19
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 158,
+                            "startColumn": 37
+                          }
+                        },
+                        "message": {
+                          "text": "'render_target_view' is an Output from 'ID3D11DeviceContext::OMSetRenderTargets' (declared at c:\\program files (x86)\\windows kits\\10\\include\\10.0.26100.0\\um\\d3d11.h:7966)"
+                        }
+                      },
+                      "kinds": [
+                        "declaration"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 159,
+                            "startColumn": 40
+                          }
+                        },
+                        "message": {
+                          "text": "'render_target_view' is an In/Out argument to 'ID3D11DeviceContext::ClearRenderTargetView' (declared at c:\\program files (x86)\\windows kits\\10\\include\\10.0.26100.0\\um\\d3d11.h:8102)"
+                        }
+                      },
+                      "kinds": [
+                        "declaration"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/User/source/repos/Tester123/Tester123/src/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 159,
+                            "startColumn": 40
+                          }
+                        },
+                        "message": {
+                          "text": "'render_target_view' should not be NULL, because this is not consistent with the SAL annotation on 'ID3D11DeviceContext::ClearRenderTargetView'"
+                        }
+                      },
+                      "kinds": [
+                        "usage"
+                      ],
+                      "importance": "essential"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tool": {
+        "driver": {
+          "name": "PREfast",
+          "fullName": "MSVC Code Analysis",
+          "version": "14.44.35222.0",
+          "informationUri": "https://aka.ms/cpp/ca"
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "file:///c:/users/user/source/repos/tester123/tester123/src/main.cpp"
+          },
+          "roles": [
+            "analysisTarget",
+            "resultFile"
+          ],
+          "hashes": {
+            "sha-256": "3816d7c2df71b3ea382db22e830038a6eaa124026341ed7d665b4ff9a71be1ee"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/user/source/repos/tester123/tester123/external/imgui/imgui.h"
+          },
+          "hashes": {
+            "sha-256": "844970ac91dfcf447a42cbc0c5ef4516d93cd4d46f2b3eae02ca482415a5ec70"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/user/source/repos/tester123/tester123/external/imgui/imconfig.h"
+          },
+          "hashes": {
+            "sha-256": "6e5687893594ebfaf8569280cfea83d025904a8a4e23bec073086f6c5bc8f7fb"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/user/source/repos/tester123/tester123/external/imgui/imgui_impl_dx11.h"
+          },
+          "hashes": {
+            "sha-256": "2f8c0eeff769d7829f8293e5e404743d91bd78d9336877961bc627d3a2831bb6"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/user/source/repos/tester123/tester123/external/imgui/imgui_impl_win32.h"
+          },
+          "hashes": {
+            "sha-256": "7e720e7fc54e348152cf8b29145f3d291da5e9026176a36d08f5b46563f7f672"
+          }
+        }
+      ]
+    }
+  ]
+}
